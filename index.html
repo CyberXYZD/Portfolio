@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>My Porfolio Webpage</title>
+    </head>
+    <body>
+        <div class = 'container'>
+            <div class = 'heading-part'>
+                <div class='logo'>
+                     <span>B</span><span>R</span><span>Y</span><span>A</span><span>N</span>
+                </div>
+                <div class = 'navbar'>
+                    <ul>
+                        <li><a href="#"class = 'active'>HOME</a> </li>
+                        <li><a href="#aboutMe" class = ''>ABOUT ME</a></li>
+                        <li><a href="#project" class = ''>PROJECTS</a></li>
+                        <li><a href="#Articles" class = ''>ARTICLES</a></li>
+                    </ul>
+                </div>
+                 <div class='social-media'>
+                    <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+                 </div>
+            </div>
+        </div>
+
+     <div class="container">
+    <div class="heading-part2">
+        <div class="introduction">
+            <h4>Senior Business Analyst</h4>
+            <h1>Hello! I'm <span>Aung Min Khant</span>,</h1>
+            <h2>From Myanmar</h2>
+            <p class="intro-tagline">Driving business value through requirement analysis and strategic IT solutions.</p>
+            <a href="#project" class="cta-button">View My Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="intro-img">
+            <img src="./images/Apple Products.jpg" alt="Aung Min Khant profile image">
+        </div>
+    </div>
+</div>
+<!-- ---------------------------------About Section---------------------------------------------- -->
+<div id="aboutMe">
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <div class="expertise-card">
+                        <h3 class="card-title">Key Expertise</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <i class="fas fa-chart-line"></i>
+                                <h3>4+</h3>
+                                <p>Years of BA Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-project-diagram"></i>
+                                <h3>8+</h3>
+                                <p>Successful Projects</p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <h3>Certified</h3>
+                                <p>Agile & Scrum </p>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-users"></i>
+                                <h3>15+</h3>
+                                <p>Stakeholders Managed</p>
+                            </div>
+                        </div>
+                        <a href="#contact" class="card-cta">Let's Connect &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="about-col-2">
+    <h1 class="sub-title">About Me</h1>
+    <p>As a Senior Business Analyst, my mission is to bridge the gap between business needs and technological solutions. I specialize in deeply understanding organizational challenges, articulating clear requirements, and driving the successful delivery of complex IT projects. My focus is on creating measurable value and streamlining processes for sustainable growth.</p>
+
+    <div class="tab-title">
+        <p class="tab_links active-link" onclick="opentab('skills', event)">Skills</p>
+        <p class="tab_links" onclick="opentab('Education', event)">Education</p>
+        <p class="tab_links" onclick="opentab('Experiences', event)">Experiences</p>
+    </div>
+
+    <div class="tab-content active-tab" id="skills">
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h4>Core Analytical Skills</h4>
+                <ul>
+                    <li>Requirements Gathering/Analysis</li>
+                    <li>Business Process Modeling</li>
+                    <li>Problem Solving</li>
+                    <li>Understanding of SDLC & Agile</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>Technical Skills</h4>
+                <ul>
+                    <li>UML & Modeling Tools</li>
+                    <li>SQL</li>
+                    <li>Web Programming</li>
+                    <li>Prototyping Tools</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>Business Acumen</h4>
+                <ul>
+                    <li>Domain Knowledge</li>
+                    <li>Stakeholder Management</li>
+                    <li>Project Management</li>
+                    <li>Requirements Prioritization</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h4>Communication</h4>
+                <ul>
+                    <li>Documentation</li>
+                    <li>Presentation Skills</li>
+                    <li>Negotiation & Facilitation</li>
+                    <li>Innovation & Continuous Improvement</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-content" id="Education">
+        <div class="education-list">
+            <div class="edu-item">
+                <span class="edu-year">Dec 2025</span>
+                <span class="edu-title">Harvard CS50 Introduction to Computer Sciences</span>
+            </div>
+            <div class="edu-item">
+                <span class="edu-year">2019 - 2020</span>
+                <span class="edu-title">Bachelor From University of Central Lancashire (First Honor Class)</span>
+            </div>
+            <div class="edu-item">
+                <span class="edu-year">2017 - 2018</span>
+                <span class="edu-title">Diploma in Level-5 Computing (NCC)</span>
+            </div>
+            <div class="edu-item">
+                <span class="edu-year">2016 - 2017</span>
+                <span class="edu-title">Diploma in Level-4 Computing (NCC)</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-content" id="Experiences">
+         <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" style="color: #ff004f; font-size: 12px; margin-bottom:5px;">2025 - Current</div>
+                    <div class="timeline-content">
+                        <h4 class="job-title">System Analyst</h4>
+                        <p class="company">Royal Venture Investment</p>
+                        <p class="description">Analyzed and defined functional requirements for  system migration, focusing on regulatory compliance and system integration.</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" style="color: #ff004f; font-size: 12px; margin-bottom:5px;">2023 - 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="job-title">Business Analyst</h4>
+                        <p class="company">KBZ-F21 Sofware & Functional Department</p>
+                        <p class="description">Analyzed and defined functional requirements for Business Unit, focusing on project delivery and business functional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" style="color: #ff004f; font-size: 12px; margin-bottom:5px;">2021 - 2023</div>
+                    <div class="timeline-content">
+                        <h4 class="job-title">Business Analyst and Compliance Officer</h4>
+                        <p class="company">MHMarkets</p>
+                        <p class="description">Analyzed and defined functional requirements for business requirements,
+                                Focusing on currency exchange and compliance, charts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- -----------------------------------------Experiences Projects----------------------------------------------- -->
+<div id="project">
+<h1 class="Project-header-text">Experiences Projects</h1>
+<div class="values-container">
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/tranditonal.png" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Tranditional Quick Access Loan</p>
+        </div>
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/Online.png" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Digitalization Quick Access Loan</p>
+        </div>
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/employee.jpg" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Employee Loan</p>
+        </div>
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/agent.png" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Agent Bank</p>
+        </div>
+
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/finbot.png" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Finbot AI System Integration</p>
+        </div>
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/cashout.png" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>HR Cash-Out System</p>
+        </div>
+        <div class="value-item" data-value="digital-loan">
+            <div class="icon-circle green-digital">
+                <img src="./images/online-book.avif" alt="Digital Loan Icon" class="custom-icon-image">
+            </div>
+            <p>Online Book-Store System (Academic)</p>
+        </div>
+    </div>
+
+
+
+</div>
+<!-- -----------------------------------Articles----------------------------------------------------- -->
+<div id="Articles">
+    <div class="container">
+        <div class="blog-section">
+            <div class="title">
+                <h2>My Articles and Community News</h2>
+                <p>Explore my insights on Business Analysis, Agile methodology, and technology trends. Stay updated with my latest contributions to the community.</p>
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="image-section">
+                        <img src="./images/art1.avif" alt="Article image for Title One">
+                    </div>
+                    <div class="content">
+                        <h4>Bridging the Gap: BA in Core Banking Migration</h4>
+                        <p>A deep dive into the critical role of a Business Analyst during complex core banking system migrations, focusing on requirement traceability and regulatory compliance management.</p>
+                        <a href="#article-one-link">Read More &rarr;</a>
+                    </div>
+                    <div class="posted-date">
+                        <p>Posted On Aug 7, 2025</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="image-section">
+                        <img src="./images/art2.avif" alt="Article image for Title Two">
+                    </div>
+                    <div class="content">
+                        <h4>Agile vs. Waterfall: Choosing the Right SDLC for BA</h4>
+                        <p>An analysis of different Software Development Life Cycles (SDLC) and how a Business Analyst adapts techniques for elicitation and documentation in each environment.</p>
+                        <a href="#article-two-link">Read More &rarr;</a>
+                    </div>
+                    <div class="posted-date">
+                        <p>Posted On July 15, 2025</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="image-section">
+                        <img src="./images/art3.avif" alt="Article image for Title Three">
+                    </div>
+                    <div class="content">
+                        <h4>Mastering Stakeholder Management in IT Projects</h4>
+                        <p>Practical strategies for identifying, analyzing, and engaging diverse stakeholder groups to ensure alignment and successful project outcomes. Focus on negotiation and facilitation skills.</p>
+                        <a href="#article-three-link">Read More &rarr;</a>
+                    </div>
+                    <div class="posted-date">
+                        <p>Posted On June 20, 2025</p>
+                    </div>
+                </div>
+
+                </div>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------------------------------Footer------------------------------------------ -->
+
+<footer>
+    <div class="container footer-grid">
+        <div class="footer-col footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills & Expertise</a></li>
+                <li><a href="#articles">My Articles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+            <h3>Get in Touch</h3>
+            <p><i class="fas fa-envelope"></i> aungminkhant200094@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +959794425882</p>
+            <p><i class="fas fa-map-marker-alt"></i> Yangon, Myanmar</p>
+        </div>
+
+        <div class="footer-col footer-social">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <a href="#contact" class="footer-cta">Let's Talk Business</a>
+        </div>
+    </div>
+
+    <div class="copyright-bar">
+        <p>&copy; 2025 Aung Min Khant. All rights reserved.</p>
+    </div>
+</footer>
+         <script src="script.js">
+
+         </script>
+    </body>
+</html>

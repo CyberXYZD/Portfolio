@@ -1,0 +1,1225 @@
+
+
+* {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #17171C;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    width: 100%;
+    border: 0px;
+}
+
+.heading-part {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    margin: 0px;
+    align-items: center;
+    padding: 0 5%;
+}
+
+/* --- Logo Section --- */
+.logo {
+    width: 20%;
+    height: auto;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 43px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.logo span {
+    display: inline-block;
+    transition: transform 0.5s ease, color 0.5s ease;
+}
+
+.logo:hover span {
+    transform: translateY(-10px);
+    color: #ff004f;
+}
+
+.logo span:nth-child(1) { transition-delay: 0.15s; }
+.logo span:nth-child(2) { transition-delay: 0.2s; }
+.logo span:nth-child(3) { transition-delay: 0.15s; }
+.logo span:nth-child(4) { transition-delay: 0.3s; }
+.logo span:nth-child(5) { transition-delay: 0.3s; }
+
+/* --- Navbar Section --- */
+.navbar {
+    width: 60%;
+    height: auto;
+    padding: 0px;
+}
+
+.navbar ul {
+    width: 100%;
+    list-style: none;
+    justify-content: center;
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar li {
+    margin: 0 20px;
+}
+
+.navbar a {
+    position: relative;
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s ease;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #ff004f;
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* --- Social Media Section --- */
+.social-media {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-media a {
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.social-media a.facebook { color: #fff; }
+.social-media a.instagram { color: #fff; }
+.social-media a.twitter { color: #fff; }
+.social-media a.linkedin { color: #fff; }
+
+.social-media a:hover {
+    color: #ff004f;
+    transform: scale(1.2);
+}
+
+/* --- Intro Section --- */
+
+:root {
+    --text-color: #ffffff;
+    --accent-color: #ff004f;
+    --secondary-accent: #00ffff;
+    --sub-text-color: #ababab;
+}
+
+
+
+/* ======================================================================= */
+
+.heading-part2 {
+    width: 100%;
+
+    min-height: calc(100vh - 100px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.introduction {
+    width: 50%;
+    padding-left: 0;
+}
+
+.introduction h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--sub-text-color);
+    margin-bottom: 5px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    animation-delay: 0.1s;
+}
+
+.introduction h1 {
+    font-size: 65px; /* Large and impactful */
+    font-weight: 900;
+    color: var(--text-color);
+    line-height: 1.1;
+    margin-bottom: 5px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    animation-delay: 0.3s;
+}
+
+.introduction h2 {
+    font-size: 65px;
+    font-weight: 900;
+    color: var(--text-color);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    animation-delay: 0.5s;
+}
+
+.introduction h1 span {
+    color: var(--secondary-accent);
+}
+
+.intro-tagline {
+    font-size: 18px;
+    color: #ccc;
+    font-weight: 500;
+    margin-bottom: 40px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    animation-delay: 0.7s;
+}
+
+/* Call to Action Button */
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.3s;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    animation-delay: 0.9s;
+}
+.cta-button:hover {
+    background-color: #ff4d9a;
+    transform: translateY(-2px);
+}
+.cta-button i {
+    margin-left: 8px;
+}
+
+
+/* Image Styling */
+.intro-img {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.intro-img img {
+    width: 80%;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.8);
+    transition: transform 0.5s;
+}
+
+.intro-img img:hover {
+    transform: scale(1.02);
+}
+
+/* Keyframes remain the same */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ======================================================================= */
+/* RESPONSIVENESS (MOBILE) */
+/* ======================================================================= */
+
+@media screen and (max-width: 768px) {
+    .heading-part2 {
+        flex-direction: column-reverse;
+        min-height: auto;
+        padding: 30px 0;
+    }
+
+    .introduction {
+        width: 100%;
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    .introduction h1, .introduction h2 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .introduction h4 {
+        font-size: 16px;
+    }
+
+    .intro-img {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .intro-img img {
+        width: 60%;
+        height: 300px;
+    }
+
+}
+
+/* ---------------------------About Section------------------------ */
+
+:root {
+    --text-color: #ffffff;
+    --accent-color: #ff004f;
+    --secondary-accent: #00ffff;
+    --sub-text-color: #ababab;
+    --bg-color-dark: #1f1f1f; /* Assuming a dark background */
+    --card-bg: #2a2a2a;
+}
+
+/* ======================================================================= */
+/* ABOUT SECTION
+/* ======================================================================= */
+
+#about {
+    width: 100%;
+    padding: 80px 5%;
+    color: var(--sub-text-color);
+    background-color: var(--bg-color-dark); /* Ensure background is set */
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Updated column widths to use flex-basis consistently */
+.about-col-1 {
+    flex-basis: 38%; /* Slightly wider for the card */
+    padding-right: 20px;
+}
+
+.about-col-2 {
+    flex-basis: 62%;
+}
+
+.sub-title {
+    font-weight: bold;
+    font-size: 60px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+
+
+/* ======================================================================= */
+/* NEW: EXPERTISE SNAPSHOT CARD STYLES */
+/* ======================================================================= */
+
+.expertise-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.4s;
+    /* Vertically center the card better next to the text */
+    margin-top: 50px;
+}
+
+.expertise-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: var(--secondary-accent);
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    border-radius: 10px;
+}
+
+.stat-item i {
+    font-size: 35px;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.stat-item h3 {
+    color: var(--text-color);
+    font-size: 24px;
+    margin: 0 0 5px 0;
+}
+
+.stat-item p {
+    font-size: 14px;
+    color: var(--sub-text-color);
+    margin: 0;
+}
+
+.card-cta {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: var(--secondary-accent);
+    color: #1f1f1f;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s;
+}
+
+.card-cta:hover {
+    background: #4dffff;
+}
+
+/* ======================================================================= */
+/* RESPONSIVENESS (MOBILE) */
+/* ======================================================================= */
+
+@media screen and (max-width: 992px) {
+    /* Stack columns vertically on tablets/mobiles */
+    .about-col-1, .about-col-2 {
+        flex-basis: 100%;
+        padding-right: 0;
+    }
+
+    .about-col-1 {
+        order: 2; /* Put the card below the About Me text on mobile */
+        margin-top: 40px;
+    }
+
+    .about-col-2 {
+        order: 1; /* Keep the text first */
+    }
+
+    .sub-title {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    /* Stack stats on smaller phones */
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================= */
+/* TAB SWITCH / BUTTON DESIGN (The Titles)   */
+/* ========================================= */
+.tab-title {
+    display: flex;
+    justify-content: space-between;
+    background-color: #2a2a2a; /* Dark background for the switch track */
+    border-radius: 50px;       /* Pill shape */
+    padding: 5px;
+    margin: 20px 0 30px 0;
+    border: 1px solid #333;
+    max-width: 100%;           /* Full width of the column */
+}
+
+.tab_links {
+    flex: 1;                   /* Equal width buttons */
+    text-align: center;
+    padding: 10px 15px;
+    margin: 0;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    color: #ababab;
+    border-radius: 40px;       /* Round individual buttons */
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.tab_links:hover {
+    color: #fff;
+}
+
+/* The Active State (The "Pink" Switch) */
+.tab_links.active-link {
+    background-color: #ff004f; /* Accent Color */
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(255, 0, 79, 0.3);
+}
+
+/* ========================================= */
+/* TAB CONTENT LOGIC (The Magic)             */
+/* ========================================= */
+
+/* 1. Hide all content by default */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease; /* Smooth fade in effect */
+}
+
+/* 2. Show content only when it has the active-tab class */
+.tab-content.active-tab {
+    display: block;
+}
+
+/* Animation definition */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================================= */
+/* SKILLS CONTENT STYLING (Grid Layout)      */
+/* ========================================= */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 Columns */
+    gap: 20px;
+}
+
+.skill-category h4 {
+    color: #00ffff; /* Secondary Accent */
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.skill-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-category li {
+    font-size: 14px;
+    margin: 8px 0;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* Add a tiny dot/arrow before list items */
+.skill-category li::before {
+    content: "\203A";
+    color: #ff004f;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* ========================================= */
+/* EDUCATION & EXPERIENCE STYLING            */
+/* ========================================= */
+
+/* Education List */
+.edu-item {
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 3px solid #ff004f;
+}
+
+.edu-year {
+    display: block;
+    color: #ff004f;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.edu-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Experience Timeline */
+.timeline-item {
+    position: relative;
+    padding-left: 30px;
+    border-left: 2px solid #333;
+    margin-bottom: 20px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -6px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background: #ff004f;
+    border-radius: 50%;
+}
+
+.job-title {
+    color: #fff;
+    margin: 0 0 5px 0;
+}
+
+.company {
+    color: #00ffff;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* ========================================= */
+/* MOBILE RESPONSIVENESS                     */
+/* ========================================= */
+@media screen and (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr; /* Stack skills on phone */
+    }
+
+    .tab_links {
+        font-size: 12px; /* Smaller text on switch */
+        padding: 8px;
+    }
+}
+/* --------------------------------------Projects Section------------------------------------------ */
+:root {
+    --green-digital: #17171C;
+    --circle-size: 100px;
+    --transition-speed: 0.3s;
+}
+
+.Project-header-text {
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 40px;
+}
+
+h2 {
+    width: 100%;
+    text-align: center;
+    color: #555;
+    margin-top: 30px;
+}
+
+.values-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 5%; /* Use percentage padding */
+}
+
+.value-item {
+    text-align: center;
+    padding: 10px 35px;
+    cursor: pointer;
+    transition: all var(--transition-speed) ease-out;
+    /* FIX: Change fixed percentage width to a calc for better wrapping */
+    width: calc(33.33% - 20px);
+    min-width: 150px; /* Ensure a minimum size */
+}
+
+.icon-circle {
+    transition: transform var(--transition-speed) ease-out, box-shadow var(--transition-speed) ease-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* You seem to be missing the width/height/border-radius for .icon-circle */
+    width: var(--circle-size);
+    height: var(--circle-size);
+    border-radius: 50%;
+    margin: 0 auto; /* Center the circle */
+    background-color: #ff004f; /* Example background */
+}
+
+.icon-circle i {
+    color: white;
+    font-size: 40px;
+}
+
+.custom-icon-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    filter: none;
+    border-radius: 50%;
+    display: block;
+    margin-left: 0;
+}
+
+.value-item p {
+    font-weight: 600;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.value-item:hover .icon-circle {
+    transform: translateY(-8px) scale(1.08);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* -------------------------Articles Section--------------------------------------------- */
+
+:root {
+    --text-color: #ffffff;
+    --accent-color: #ff004f;
+    --secondary-accent: #00ffff;
+    --sub-text-color: #ababab;
+    --bg-color-dark: #1f1f1f;
+    --card-bg: #2a2a2a;
+}
+
+
+:root {
+    --text-color: #ffffff;
+    --accent-color: #ff004f;    /* Pink */
+    --secondary-accent: #00ffff; /* Cyan/Aqua */
+    --sub-text-color: #ababab;
+    --bg-color-dark: #1f1f1f;
+    --card-bg: #2a2a2a;
+}
+
+/* ======================================================================= */
+/* ARTICLES SECTION STYLING */
+/* ======================================================================= */
+
+#Articles {
+    background-color: var(--bg-color-dark);
+    padding: 80px 0px;
+
+}
+
+.blog-section {
+    width: 100%;
+    padding: 0 5%;
+}
+
+/* Title Section */
+.blog-section .title {
+    max-width: 800px;
+    text-align: center;
+    margin: -50px auto 50px;
+
+}
+
+.blog-section .title h2 {
+    font-size: 45px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.blog-section .title p {
+    font-size: 16px;
+    color: var(--sub-text-color);
+    font-weight: 400;
+}
+
+/* Cards Grid */
+.cards {
+    display: grid;
+    /* Responsive layout: 3 columns on desktop, adapts down */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Individual Card */
+.cards .card {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover Effect - Card Lift and Glow */
+.cards .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5), 0 0 10px var(--accent-color);
+}
+
+/* Image Section */
+.image-section {
+    height: 200px;
+    overflow: hidden;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+/* Image zoom on hover */
+.cards .card:hover .image-section img {
+    transform: scale(1.1);
+}
+
+/* Content Area */
+.content {
+    padding: 20px;
+    flex-grow: 1; /* Pushes date to the bottom */
+}
+
+.content h4 {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent-color); /* Pink Title */
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 14px;
+    color: var(--sub-text-color);
+    line-height: 1.5;
+    margin-bottom: 15px;
+    /* Optional: Limit lines for aesthetic consistency */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+}
+
+/* Read More Button (Cyan Button) */
+.content a {
+    text-decoration: none;
+    color: #1f1f1f; /* Dark text on bright button */
+    display: inline-block;
+    background-color: var(--secondary-accent);
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.content a:hover {
+    background-color: #4dffff;
+    transform: translateX(5px);
+}
+
+/* Posted Date (Clean Footer) */
+.card .posted-date {
+    position: static;
+    display: block;
+    padding: 15px 20px;
+    border-top: 1px solid #333;
+    margin-top: auto; /* Ensures it's always at the very bottom */
+    background-color: #232323;
+}
+
+.card .posted-date p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--accent-color); /* Pink Date Text */
+    font-weight: 500;
+    text-align: right;
+}
+
+/* ======================================================================= */
+/* MEDIA QUERIES (RESPONSIVENESS) */
+/* ======================================================================= */
+
+@media screen and (max-width: 768px) {
+    .blog-section .title h2 {
+        font-size: 30px;
+    }
+}
+
+/* ----------------------------------Footer Section---------------------------------------------------------- */
+
+/* Custom variables (re-used) */
+:root {
+    --text-color: #ffffff;
+    --accent-color: #ff004f;    /* Pink */
+    --secondary-accent: #00ffff; /* Cyan/Aqua */
+    --sub-text-color: #ababab;
+    --bg-color-dark: #1f1f1f;
+    --footer-bg: #111111; /* Even darker background for the footer */
+}
+
+/* ========================================= */
+/* FOOTER STYLING */
+/* ========================================= */
+footer {
+    width: 100%;
+    background-color: var(--footer-bg);
+    color: var(--sub-text-color);
+    padding: 40px 0 0; /* Top padding for content */
+    border-top: 3px solid var(--accent-color); /* Strong top border */
+}
+
+/* Footer Grid Layout (Desktop) */
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    padding-bottom: 40px;
+}
+
+.footer-col {
+    flex-basis: 30%; /* Three columns of equal width */
+    margin-bottom: 30px;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--secondary-accent); /* Cyan headings */
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 5px;
+}
+
+/* Quick Links (List) */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: var(--sub-text-color);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+    display: inline-block;
+}
+
+.footer-links ul li a:hover {
+    color: var(--text-color);
+    transform: translateX(5px);
+}
+
+/* Contact Info */
+.footer-contact p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: var(--sub-text-color);
+}
+
+.footer-contact i {
+    color: var(--accent-color); /* Pink icons */
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Social Icons */
+.social-icons a {
+    color: var(--text-color);
+    font-size: 24px;
+    margin-right: 15px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--accent-color); /* Pink hover effect */
+    transform: translateY(-3px);
+}
+
+/* Footer CTA Button (Call to Action) */
+.footer-cta {
+    display: inline-block;
+    padding: 10px 20px;
+    background: var(--accent-color);
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.footer-cta:hover {
+    background: #ff4d8d;
+}
+
+/* Copyright Bar (The bottom-most section) */
+.copyright-bar {
+    background-color: #0d0d0d; /* Slightly different shade for contrast */
+    padding: 15px 0;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.copyright-bar p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--sub-text-color);
+}
+
+/* ========================================= */
+/* RESPONSIVENESS (Mobile Layout) */
+/* ========================================= */
+@media screen and (max-width: 768px) {
+    .footer-grid {
+        flex-direction: column;
+    }
+    .footer-col {
+        flex-basis: 100%; /* Stack columns vertically */
+        text-align: center;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .footer-links ul {
+        text-align: center;
+    }
+
+    .footer-contact p {
+        text-align: center;
+        padding-left: 20px;
+    }
+    /* Center social media */
+    .footer-social {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* ======================================================================= */
+/* !!! MEDIA QUERIES FOR RESPONSIVENESS !!! */
+/* ======================================================================= */
+
+/* --- Tablet/Small Desktop (Max width 1024px) --- */
+@media screen and (max-width: 1024px) {
+    .heading-part {
+        height: 80px;
+    }
+
+    .logo {
+        font-size: 35px;
+        width: 25%;
+    }
+
+    .navbar {
+        width: 50%;
+    }
+
+    .navbar li {
+        margin: 0 10px;
+    }
+
+    .social-media {
+        width: 25%;
+    }
+
+    /* Intro Section */
+    .heading-part2 {
+        height: auto; /* Allow height to adjust */
+        padding: 50px 5%;
+    }
+
+    .introduction h1 {
+        font-size: 36px;
+    }
+    .introduction h4 {
+        font-size: 18px;
+    }
+    .introduction h1, .introduction h4 {
+        padding-left: 0; /* Remove fixed indent on smaller screens */
+        text-align: center;
+    }
+
+    .intro-img img {
+        height: 40vh;
+    }
+
+    /* About Section */
+    .sub-title {
+        font-size: 50px;
+    }
+
+    .about-col-1 img {
+        height: 450px;
+        margin-left: 0;
+    }
+
+    /* Projects Section */
+    .value-item {
+        /* Change from 3 to 2 items per row */
+        width: calc(50% - 10px);
+    }
+
+    /* Blog Section */
+    .blog-section .title {
+        width: 90%;
+    }
+}
+
+/* --- Mobile (Max width 768px) --- */
+@media screen and (max-width: 768px) {
+    /* Header/Navbar */
+    .heading-part {
+        flex-wrap: wrap; /* Allow items to wrap */
+        height: auto;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .logo {
+        font-size: 30px;
+        width: 100%; /* Logo takes full width */
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+        order: 3; /* Push navbar below the social media icons */
+    }
+
+    .navbar ul {
+        flex-wrap: wrap; /* Allow links to wrap */
+    }
+
+    .navbar li {
+        margin: 5px 10px;
+    }
+
+    .social-media {
+        width: 100%;
+        justify-content: center;
+        order: 2; /* Position social media icons below the logo */
+        margin-bottom: 10px;
+    }
+
+    /* Intro Section */
+    .heading-part2 {
+        flex-direction: column-reverse; /* Stack intro image above text */
+        height: auto;
+    }
+
+    .introduction {
+        width: 100%;
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    .introduction h1, .introduction h4 {
+        text-align: center;
+    }
+
+    .intro-img {
+        width: 100%;
+    }
+
+    .intro-img img {
+        width: 90%;
+        height: 35vh;
+    }
+
+    /* About Section */
+    .row {
+        flex-direction: column; /* Stack the two main columns */
+    }
+
+    .about-col-1, .about-col-2 {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .about-col-1 {
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .about-col-1 img {
+        width: 70%;
+        height: 400px;
+        margin: 0 auto;
+    }
+
+    .tab-title {
+        /* Allow tab links to wrap or reduce margin */
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+    }
+
+    .tab_links {
+        margin-right: 20px;
+        font-size: 16px;
+    }
+
+    .session {
+        flex-direction: column; /* Stack the sessions */
+    }
+    .session1, .session2 {
+        width: 100%;
+    }
+
+    /* Projects Section */
+    .value-item {
+        /* Change to 1 item per row for very small screens */
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Blog Section */
+    .blog-section .title {
+        width: 100%;
+        padding: 0 5%;
+    }
+
+    .cards {
+        /* Let the auto-fit handle the stacking */
+        grid-gap: 30px;
+    }
+
+    .cards .card {
+        height: auto; /* Allow height to adjust based on content */
+    }
+}
